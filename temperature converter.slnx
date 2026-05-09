@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="temperature converter.vcxproj" Id="8f7f3a21-4c84-43e3-b701-344013fe3bfb" />
+</Solution>
